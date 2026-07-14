@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Haven — Smart Home Monitor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#"><span class="brand-mark">⌂</span><span>haven<span class="brand-dot">.</span></span></a>
+        <nav aria-label="Main navigation">
+          <button class="nav-item active" data-page="Overview"><span>⌘</span>Overview</button>
+          <button class="nav-item" data-page="Rooms"><span>▦</span>Rooms</button>
+          <button class="nav-item" data-page="Automations"><span>✦</span>Automations</button>
+          <button class="nav-item" data-page="Energy"><span>ϟ</span>Energy</button>
+          <button class="nav-item" data-page="Security"><span>◉</span>Security</button>
+        </nav>
+        <div class="sidebar-footer">
+          <button class="nav-item" data-page="Settings"><span>⚙</span>Settings</button>
+          <div class="home-switch"><span class="avatar">AM</span><div><strong>Amara's Home</strong><small>3 devices online</small></div><span class="chevron">⌄</span></div>
+        </div>
+      </aside>
+
+      <main>
+        <header class="topbar">
+          <div><p class="eyebrow">TUESDAY, 14 JULY</p><h1>Good morning, Amara <span>✦</span></h1></div>
+          <div class="header-actions"><button class="icon-button" aria-label="Notifications">♧<i></i></button><button class="profile">AM</button></div>
+        </header>
+
+        <section class="status-card">
+          <div class="status-copy"><div class="live"><b></b> ALL SYSTEMS NORMAL</div><h2>Your home is calm and secure.</h2><p>24 devices connected across 5 rooms. Everything is right where it should be.</p></div>
+          <div class="weather"><span class="sun">☼</span><div><strong>28°</strong><small>Abuja, Nigeria</small></div><div class="weather-meta"><span>HUMIDITY <b>62%</b></span><span>OUTSIDE <b>29°</b></span></div></div>
+        </section>
+
+        <section class="metrics" aria-label="Home metrics">
+          <article><div class="metric-icon violet">⌂</div><div><span>Indoor temperature</span><strong>24.5°<small>C</small></strong><em class="good">↓ 1.2° from yesterday</em></div></article>
+          <article><div class="metric-icon orange">ϟ</div><div><span>Energy usage</span><strong>4.8<small> kWh</small></strong><em>Today so far</em></div><div class="sparkline orange-line"></div></article>
+          <article><div class="metric-icon teal">◌</div><div><span>Air quality</span><strong>Excellent</strong><em class="good">● AQI 18 · Very healthy</em></div></article>
+          <article><div class="metric-icon pink">◉</div><div><span>Security</span><strong>Armed</strong><em class="good">● All entries secure</em></div></article>
+        </section>
+
+        <section class="content-grid">
+          <div class="room-section">
+            <div class="section-title"><div><p class="eyebrow">SPACES</p><h2>Rooms at a glance</h2></div><button class="text-button">View all rooms <span>→</span></button></div>
+            <div class="rooms">
+              <article class="room-card active-room"><div class="room-top"><span class="room-icon">⌂</span><button class="switch on" data-device="Living room lights" aria-label="Toggle Living room lights"><i></i></button></div><h3>Living room</h3><p><b>3</b> devices on</p><div class="room-bottom"><span>24.0°</span><span class="dot live-dot"></span></div></article>
+              <article class="room-card"><div class="room-top"><span class="room-icon">☾</span><button class="switch" data-device="Bedroom lights" aria-label="Toggle Bedroom lights"><i></i></button></div><h3>Master bedroom</h3><p>All devices off</p><div class="room-bottom"><span>23.5°</span><span class="dot"></span></div></article>
+              <article class="room-card"><div class="room-top"><span class="room-icon">⌇</span><button class="switch on" data-device="Kitchen lights" aria-label="Toggle Kitchen lights"><i></i></button></div><h3>Kitchen</h3><p><b>2</b> devices on</p><div class="room-bottom"><span>25.0°</span><span class="dot live-dot"></span></div></article>
+              <article class="room-card"><div class="room-top"><span class="room-icon">▤</span><button class="switch" data-device="Office lights" aria-label="Toggle Office lights"><i></i></button></div><h3>Home office</h3><p>All devices off</p><div class="room-bottom"><span>23.8°</span><span class="dot"></span></div></article>
+            </div>
+          </div>
+
+          <aside class="activity-panel"><div class="section-title"><div><p class="eyebrow">LIVE FEED</p><h2>Recent activity</h2></div><button class="more" aria-label="More activity options">•••</button></div><div class="activity-list"><div class="activity"><span class="activity-icon blue">⌁</span><div><strong>Front door unlocked</strong><p>Opened by Amara · <time>8:42 AM</time></p></div></div><div class="activity"><span class="activity-icon yellow">☼</span><div><strong>Living room lights on</strong><p>Sunrise routine · <time>7:00 AM</time></p></div></div><div class="activity"><span class="activity-icon purple">♨</span><div><strong>Thermostat adjusted</strong><p>Set to 24° · <time>6:35 AM</time></p></div></div><div class="activity"><span class="activity-icon green">◉</span><div><strong>Security system armed</strong><p>Night routine · <time>11:30 PM</time></p></div></div></div><button class="full-width">View activity history</button></aside>
+        </section>
+
+        <section class="bottom-grid">
+          <article class="energy-card"><div class="section-title"><div><p class="eyebrow">ENERGY</p><h2>Today's usage</h2></div><button class="period">Today⌄</button></div><div class="energy-chart"><div class="usage"><strong>4.8 <small>kWh</small></strong><p>You're using <b>12% less</b> than usual</p></div><div class="bars" aria-label="Energy usage chart"><i style="--h:32%"></i><i style="--h:54%"></i><i style="--h:42%"></i><i style="--h:78%"></i><i style="--h:93%"></i><i style="--h:69%"></i><i style="--h:48%"></i><i style="--h:58%"></i><i style="--h:33%"></i><i style="--h:21%"></i><i style="--h:26%"></i><i style="--h:16%"></i></div></div><div class="chart-labels"><span>12 AM</span><span>6 AM</span><span>12 PM</span><span>6 PM</span><span>Now</span></div></article>
+          <article class="routine-card"><div class="section-title"><div><p class="eyebrow">UP NEXT</p><h2>Scheduled routines</h2></div><button class="more" aria-label="More routines">•••</button></div><div class="routine"><span class="routine-icon">☼</span><div><strong>Good morning</strong><p>Lights, curtains &amp; news briefing</p></div><time>7:00 AM</time></div><div class="routine"><span class="routine-icon indigo">☾</span><div><strong>Wind down</strong><p>Dim lights &amp; lock doors</p></div><time>10:30 PM</time></div><button class="add-routine">+ Add a new routine</button></article>
+        </section>
+      </main>
+    </div>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
